@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #102C3A;
+  --color-navy-light: #193E50;
+  --color-navy-dark: #0A1E28;
+  --color-sage: #E9F0EF;
+  --color-sage-border: #D1DFDD;
+  --color-gold: #C7A76C;
+  --color-gold-dark: #A8874B;
+  --color-offwhite: #FAFBFA;
+  --color-text: #263238;
+  --color-text-muted: #52616B;
+}
+
+@theme inline {
+  --color-navy: #102C3A;
+  --color-navy-light: #193E50;
+  --color-navy-dark: #0A1E28;
+  --color-sage: #E9F0EF;
+  --color-sage-border: #D1DFDD;
+  --color-gold: #C7A76C;
+  --color-gold-dark: #A8874B;
+  --color-offwhite: #FAFBFA;
+  --color-ink: #263238;
+  --color-ink-muted: #52616B;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFBFA;
+  color: #263238;
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Subtle accessible focus ring */
+:focus-visible {
+  outline: 2px solid #C7A76C;
+  outline-offset: 2px;
+}
+
+/* Clean custom details/summary marker removal */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
